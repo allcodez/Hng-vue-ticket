@@ -7,7 +7,7 @@
   >
     <div class="flex h-16 items-center border-b px-4">
       <RouterLink v-if="!isCollapsed" to="/dashboard" class="font-syne text-xl font-bold">
-        TicketApp
+        - TixTic
       </RouterLink>
       <RouterLink v-else to="/dashboard" class="font-syne text-xl font-bold">
         T
