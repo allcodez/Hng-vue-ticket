@@ -1,0 +1,12 @@
+import { createApp } from 'vue'
+import App from './App.vue'
+import router from './router'
+import './style.css'
+import 'vue-sonner/style.css'
+
+import { Toaster } from 'vue-sonner'
+
+const app = createApp(App)
+app.use(router)
+app.component('Toaster', Toaster)
+app.mount('#app')
